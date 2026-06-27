@@ -1,0 +1,12 @@
+{
+    "predictions": [
+        {
+            "ID": 4,
+            "prediction": 0.8123
+        },
+        {
+            "ID": 1,
+            "prediction": 0.1245
+        }
+    ]
+}
